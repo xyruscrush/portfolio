@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Mercer - Personal Website</title>
+    <style>
+        body {
+            font-family: Georgia, serif;
+            line-height: 1.6;
+            color: #111;
+            background-color: #fff;
+            max-width: 650px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        
+        header {
+            margin-bottom: 30px;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 10px;
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin: 0 0 10px 0;
+        }
+
+        nav a {
+            margin-right: 15px;
+            color: #0066cc;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            margin-top: 30px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 5px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 15px;
+        }
+
+        .project-title {
+            font-weight: bold;
+        }
+
+        .job-title {
+            font-weight: bold;
+        }
+
+        .job-meta {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .contact-form {
+            max-width: 400px;
+            margin-top: 15px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 6px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: #333;
+            color: #fff;
+            padding: 8px 16px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #555;
+        }
+
+        footer {
+            margin-top: 60px;
+            border-top: 1px solid #ccc;
+            padding-top: 20px;
+            font-size: 0.9rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Alex Mercer</h1>
+        <p>Software Developer from Seattle</p>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Hi, I'm Alex. I am a junior software developer. I build simple web apps, write scripts, and enjoy working with command-line tools. I use HTML, CSS, JavaScript, and Go.</p>
+        <p>Outside of coding, I like reading science fiction and hiking in the Pacific Northwest.</p>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <ul>
+            <li>
+                <span class="project-title"><a href="https://github.com/example/task-tracker" target="_blank">Task Tracker CLI</a></span> — A command-line tool written in Go for managing daily todo lists in markdown format.
+            </li>
+            <li>
+                <span class="project-title"><a href="https://github.com/example/weather-app" target="_blank">Simple Weather WebApp</a></span> — A basic frontend page using standard HTML/CSS and Javascript that fetches weather reports from a public API.
+            </li>
+            <li>
+                <span class="project-title"><a href="https://github.com/example/bookstore-api" target="_blank">Bookstore Backend API</a></span> — A Node.js and Express backend API for managing a book inventory, utilizing SQLite for storage.
+            </li>
+        </ul>
+    </section>
+
+    <section id="experience">
+        <h2>Experience</h2>
+        <ul>
+            <li>
+                <span class="job-title">Junior Software Engineer</span> at Pinnacle Tech Solutions <br>
+                <span class="job-meta">June 2024 – Present</span>
+                <p style="margin: 5px 0 0 0;">Write simple code, troubleshoot small bugs, and assist the engineering team with web development tasks.</p>
+            </li>
+            <li>
+                <span class="job-title">Software Developer Intern</span> at Apex Web Services <br>
+                <span class="job-meta">Jan 2024 – May 2024</span>
+                <p style="margin: 5px 0 0 0;">Helped update website UI, ran automated testing scripts, and participated in planning meetings.</p>
+            </li>
+        </ul>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <p>HTML, CSS, JavaScript (ES6), Node.js, Go, SQLite, Git, Linux command line.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>You can email me at <a href="mailto:alex.mercer@example.com">alex.mercer@example.com</a> or fill out this simple form:</p>
+        
+        <form class="contact-form" id="contact-form">
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+            </div>
+            <button type="submit">Submit</button>
+        </form>
+        <div id="form-status" style="margin-top: 15px; display: none; color: green; font-weight: bold;"></div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Alex Mercer. Built using basic HTML and CSS.</p>
+    </footer>
+
+    <script>
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const status = document.getElementById('form-status');
+            status.textContent = "Thank you, " + name + "! Your message was sent.";
+            status.style.display = 'block';
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>
