@@ -21,10 +21,4 @@ This is a clean, simple, and minimalist personal portfolio website built with st
  Getting Started
 To view the portfolio website locally, simply open the `index.html` file in any web browser of your choice.
 
-```bash
-# On Linux:
-xdg-open index.html
 
-# On macOS:
-open index.html
-```
