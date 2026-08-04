@@ -1,4 +1,4 @@
-# Alex Mercer - Personal Portfolio Website
+# Parvez Ali- Personal Portfolio Website
 
 This is a clean, simple, and minimalist personal portfolio website built with standard HTML and CSS. It is designed to be highly readable, fast, and responsive—resembling a classic academic or developer homepage.
 
