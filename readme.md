@@ -2,7 +2,7 @@
 
 This is a clean, simple, and minimalist personal portfolio website built with standard HTML and CSS. It is designed to be highly readable, fast, and responsive—resembling a classic academic or developer homepage.
 
-## Features
+ Features
 - **Minimalist Design**: Clean layouts using Georgia font and simple line borders, with no unnecessary animations or fancy scripts.
 - **Single Page Layout**: Everything is presented on a single scrollable page, with smooth navigation links.
 - **Sections**:
@@ -13,12 +13,12 @@ This is a clean, simple, and minimalist personal portfolio website built with st
   - **Contact**: An interactive contact form with client-side validation and success feedback.
 - **Mobile Responsive**: Adapts automatically to smaller screens (phones and tablets) without content overflow.
 
-## Tech Stack
+ Tech Stack
 - **Structure**: HTML5
 - **Style**: CSS3 (Vanilla)
 - **Logic**: Vanilla JavaScript (for handling form submission feedback)
 
-## Getting Started
+ Getting Started
 To view the portfolio website locally, simply open the `index.html` file in any web browser of your choice.
 
 ```bash
